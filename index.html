@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ABR Real Estate</title>
+<meta name="description" content="ABR markets Egypt's finest residential, commercial, administrative, medical and coastal properties from leading developers. Talk to an advisor today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"ABR Real Estate","areaServed":"Egypt","telephone":"+201000000000"}</script>
+<style>
+/* VOICE: quiet, assured, editorial — a luxury property brochure, not a listings portal.
+   IDEA: a printed architectural portfolio; each section is a spread.
+   PICTURE: drawn architectural scenes (towers at dusk, villas, coast) in charcoal, ivory and champagne.
+   COLOUR and TYPE: charcoal #151513, ivory #f6f2ea, champagne #b8996a sparingly; Cormorant Garamond titles, Manrope body, IBM Plex Sans Arabic.
+   LAYOUT: full-bleed hero with search, then alternating ivory / charcoal bands, editorial grids, square corners. */
+:root{color-scheme:light;--ink:#151513;--ink2:#4a4741;--ivory:#f6f2ea;--paper:#fbf9f5;--gray:#ecebe7;--line:#d9d4ca;--gold:#b8996a;--gold2:#8c7148;
+--disp:'Cormorant Garamond',Georgia,serif;--body:'Manrope',system-ui,sans-serif}
+html[lang=ar]{--disp:'IBM Plex Sans Arabic',Tahoma,sans-serif;--body:'IBM Plex Sans Arabic',Tahoma,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip;animation:in .8s ease both}
+@keyframes in{from{opacity:0}}
+img,svg{display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-weight:500;line-height:1.05;margin:0;text-wrap:balance}
+html[lang=ar] h1,html[lang=ar] h2{line-height:1.3;font-weight:600}
+h2{font-size:clamp(32px,4.2vw,50px)}
+h3{font-size:24px}
+html[lang=ar] h3{font-size:20px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}
+.dark{background:var(--ink);color:var(--ivory)}
+.gray{background:var(--gray)}
+.kick{font-size:14px;color:var(--gold2);margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.kick::before{content:"";width:28px;height:1px;background:currentColor}
+.dark .kick{color:var(--gold)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.head p{max-width:520px;color:var(--ink2)}
+.dark .head p{color:#bdb6aa}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;font:600 15px var(--body);border:1px solid var(--ink);background:var(--ink);color:var(--ivory);text-decoration:none;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--ivory)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.btn.gold:hover{background:transparent;color:var(--gold)}
+.btn.ghost{background:transparent;border-color:rgba(246,242,234,.6);color:var(--ivory)}
+.btn.ghost:hover{background:var(--ivory);color:var(--ink)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,box-shadow .35s;color:var(--ivory)}
+.nav.solid{background:rgba(21,21,19,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:76px;padding:0 max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo b{font:600 24px var(--disp);font-family:'Cormorant Garamond',serif;letter-spacing:.06em}
+.logo small{display:block;font-size:12px;opacity:.7;line-height:1.2}
+.links{display:flex;gap:26px;margin-inline-start:auto;list-style:none;padding:0;margin-block:0}
+.links a{text-decoration:none;font-size:15px;opacity:.85;padding:8px 0;border-bottom:1px solid transparent}
+.links a:hover{opacity:1;border-color:var(--gold)}
+.lang{background:none;border:1px solid rgba(246,242,234,.35);color:inherit;min-height:40px;padding:0 14px;font:500 14px var(--body);cursor:pointer}
+.menu{display:none;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+@media(max-width:1060px){.links{display:none}.nav .cta{display:none}.menu{display:block}.lang{margin-inline-start:auto}
+ .nav.open .links{display:flex;flex-direction:column;position:absolute;top:76px;inset-inline:0;background:var(--ink);padding:16px max(5vw,16px) 28px;gap:4px}
+ .nav.open .links a{display:block;padding:12px 0;font-size:18px}}
+/* hero */
+.hero{position:relative;min-height:min(100svh,920px);display:flex;align-items:flex-end;color:var(--ivory);background:var(--ink);overflow:hidden}
+.hero .art{position:absolute;inset:0}
+.hero .art svg{width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,12,.55),rgba(14,14,12,.15) 35%,rgba(14,14,12,.85) 78%),linear-gradient(90deg,rgba(14,14,12,.6),transparent 65%)}
+html[dir=rtl] .hero::after{background:linear-gradient(180deg,rgba(14,14,12,.55),rgba(14,14,12,.15) 35%,rgba(14,14,12,.85) 78%),linear-gradient(270deg,rgba(14,14,12,.6),transparent 65%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding:150px max(5vw,16px) 56px;max-width:1340px}
+.hero h1{font-size:clamp(46px,7vw,100px);max-width:15ch}
+html[lang=ar] .hero h1{font-size:clamp(38px,5.6vw,76px);max-width:16ch}
+.hero .sub{font-size:clamp(17px,1.6vw,20px);max-width:600px;margin:22px 0 32px;color:#ddd6ca}
+.acts{display:flex;gap:14px;flex-wrap:wrap}
+.search{margin-top:52px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;background:var(--paper);color:var(--ink);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.search label{display:block;padding:14px 22px;border-inline-end:1px solid var(--line)}
+.search span{display:block;font-size:13px;color:var(--ink2)}
+.search select{width:100%;border:0;background:transparent;font:500 16px var(--body);color:var(--ink);padding:4px 0;cursor:pointer;min-height:32px}
+.search .btn{min-height:100%;padding:0 34px}
+@media(max-width:760px){.search{grid-template-columns:1fr}.search label{border-inline-end:0;border-bottom:1px solid var(--line)}.search .btn{min-height:56px}}
+/* projects */
+.filter{display:none;align-items:center;gap:14px;margin:-20px 0 28px;font-size:15px;color:var(--ink2);flex-wrap:wrap}
+.filter.on{display:flex}
+.filter button{background:none;border:0;border-bottom:1px solid var(--ink);font:600 15px var(--body);cursor:pointer;padding:4px 0;color:var(--ink)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+@media(max-width:960px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--paper);display:flex;flex-direction:column;border:1px solid var(--line);transition:transform .4s,box-shadow .4s}
+.card:hover{transform:translateY(-4px);box-shadow:0 26px 50px -30px rgba(21,21,19,.45)}
+.pic{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--gray)}
+.pic svg{width:100%;height:100%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card:hover .pic svg,.tile:hover svg{transform:scale(1.05)}
+.tag{position:absolute;inset-block-start:16px;inset-inline-start:16px;background:rgba(21,21,19,.82);color:var(--ivory);font-size:13px;padding:5px 12px}
+.pic .loc{position:absolute;inset-inline:0;bottom:0;padding:40px 18px 14px;color:var(--ivory);font-size:14px;background:linear-gradient(transparent,rgba(14,14,12,.7))}
+.body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.dev{font-size:13px;color:var(--gold2)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;border-top:1px solid var(--line);padding-top:16px;font-size:14px}
+.facts dt{color:var(--ink2);font-size:13px}
+.facts dd{margin:0;font-weight:600;white-space:nowrap}
+.card .btn{margin-top:auto;width:100%}
+.note{font-size:13px;color:var(--ink2);margin-top:22px}
+.dark .note{color:#9c958a}
+.center{text-align:center;margin-top:44px}
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.tile{position:relative;aspect-ratio:5/4;overflow:hidden;color:var(--ivory);text-decoration:none;cursor:pointer;border:0;padding:0;background:var(--ink);font:inherit;text-align:start}
+.tile svg{position:absolute;inset:0;width:100%;height:100%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,12,0) 30%,rgba(14,14,12,.55) 60%,rgba(14,14,12,.9))}
+.tile .t{text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.tile .t{position:absolute;inset-inline:0;bottom:0;z-index:1;padding:24px;display:flex;justify-content:space-between;align-items:end;gap:12px}
+.tile .go{font-size:14px;border-bottom:1px solid var(--gold);padding-bottom:2px;white-space:nowrap}
+@media(max-width:860px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.tiles{grid-template-columns:minmax(0,1fr)}}
+/* locations */
+.locs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:300px;gap:2px}
+.locs .tile{aspect-ratio:auto}
+.locs .tile:nth-child(1){grid-column:span 2;grid-row:span 2}
+.locs .tile:nth-child(6){grid-column:span 2}
+.locs .t{flex-direction:column;align-items:flex-start}
+.locs .t p{font-size:14px;color:#ddd6ca;max-width:42ch}
+.locs .tile:nth-child(1) h3{font-size:36px}
+@media(max-width:900px){.locs{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:260px}.locs .tile:nth-child(1){grid-row:span 1}}
+@media(max-width:520px){.locs{grid-template-columns:minmax(0,1fr)}.locs .tile:nth-child(n){grid-column:auto}}
+/* developers */
+.devs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #34322d;border-inline-start:1px solid #34322d}
+.devs div{aspect-ratio:2/1;display:grid;place-items:center;border-bottom:1px solid #34322d;border-inline-end:1px solid #34322d;color:#6f6a61;font-size:14px}
+@media(max-width:700px){.devs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* why */
+.why{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:start}
+.bens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.ben{padding:28px 0;border-top:1px solid var(--line);display:flex;gap:18px}
+.ben:nth-child(odd){padding-inline-end:28px}
+.ben svg{flex:none;width:34px;height:34px;stroke:var(--gold2);fill:none;stroke-width:1.3}
+.ben h3{font-size:22px;margin-bottom:6px}
+html[lang=ar] .ben h3{font-size:18px}
+.ben p{font-size:15px;color:var(--ink2)}
+@media(max-width:900px){.why{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.bens{grid-template-columns:minmax(0,1fr)}.ben:nth-child(odd){padding-inline-end:0}}
+/* opportunities */
+.tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:8px;scrollbar-width:none}
+.tabs button{flex:none;min-height:44px;padding:0 18px;background:transparent;border:1px solid #3d3a34;color:#cfc8bb;font:500 14px var(--body);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
+.opps{border-top:1px solid #3d3a34}
+.opp{display:grid;grid-template-columns:minmax(0,2.2fr) repeat(3,minmax(0,1fr)) auto;gap:20px;align-items:center;padding:22px 0;border-bottom:1px solid #3d3a34}
+.opp h3{font-size:24px}
+.opp small{display:block;color:#9c958a;font-size:13px}
+.opp b{font-weight:600;white-space:nowrap}
+.opp .btn{min-height:44px;padding:0 18px}
+@media(max-width:860px){.opp{grid-template-columns:repeat(3,minmax(0,1fr))}.opp>div:first-child{grid-column:1/-1}.opp .btn{grid-column:1/-1}}
+@media(max-width:480px){.opp{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(32px,6vw,90px);align-items:center}
+.about .pic{aspect-ratio:4/5}
+.about .lead{font-size:18px;color:var(--ink2);margin:22px 0 30px}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:22px 30px}
+.pillars h3{font-size:20px;margin-bottom:6px;padding-top:14px;border-top:1px solid var(--gold)}
+html[lang=ar] .pillars h3{font-size:17px}
+.pillars p{font-size:15px;color:var(--ink2)}
+@media(max-width:900px){.about{grid-template-columns:minmax(0,1fr)}.about .pic{aspect-ratio:16/10}}
+@media(max-width:520px){.pillars{grid-template-columns:1fr}}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,90px)}
+.chan{display:grid;gap:2px;margin-top:34px}
+.chan a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;background:#1f1e1b;text-decoration:none;min-height:60px;transition:background .25s}
+.chan a:hover{background:#2a2925}
+.chan small{color:#9c958a;font-size:13px;display:block}
+.chan bdi{white-space:nowrap}
+#lead{background:var(--paper);color:var(--ink);padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+.f label{font-size:14px;font-weight:600}
+.f input,.f select,.f textarea{font:16px var(--body);padding:12px 14px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:48px;border-radius:0}
+.f textarea{min-height:110px;resize:vertical}
+.f input[aria-invalid=true]{border-color:#a3402e}
+.err{font-size:13px;color:#a3402e;min-height:0}
+#lead .btn{grid-column:1/-1}
+.ok{grid-column:1/-1;display:none;padding:20px;background:var(--gray)}
+.ok.on{display:block}
+.ok a{margin-top:14px}
+@media(max-width:900px){.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){#lead{grid-template-columns:1fr}}
+/* footer */
+footer{background:#0e0e0c;color:#bdb6aa;padding:72px max(5vw,16px) 28px}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:40px}
+footer h4{color:var(--ivory);font:600 14px var(--body);margin:0 0 16px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:15px}
+footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
+.copy{border-top:1px solid #2a2925;margin-top:56px;padding-top:24px;font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:860px){.fgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.fgrid{grid-template-columns:1fr}}
+/* whatsapp + modal */
+.wa{position:fixed;inset-block-end:22px;inset-inline-end:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45);transition:transform .25s}
+.wa:hover{transform:scale(1.07)}
+.modal{position:fixed;inset:0;z-index:80;background:rgba(14,14,12,.6);display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.sheet{background:var(--paper);max-width:860px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr}
+.sheet .pic{aspect-ratio:auto;min-height:280px}
+.sheet .in{padding:32px;display:flex;flex-direction:column;gap:16px}
+.x{align-self:flex-end;background:none;border:0;font-size:28px;line-height:1;width:44px;height:44px;cursor:pointer;margin:-16px -16px 0 0;color:var(--ink)}
+@media(max-width:700px){.sheet{grid-template-columns:1fr}}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
+.rv.seen{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+ <div class="wrap">
+  <a class="logo" href="#home" aria-label="ABR home">
+   <svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#b8996a" stroke-width="1.4"><path d="M4 31V14L17 4l13 10v17"/><path d="M11 31V19h12v12"/><path d="M2 31h30"/></svg>
+   <span><b>ABR</b><small data-i="tag">Real Estate Marketing</small></span>
+  </a>
+  <ul class="links" id="links">
+   <li><a href="#home" data-i="n1">Home</a></li><li><a href="#projects" data-i="n2">Projects</a></li><li><a href="#developers" data-i="n3">Developers</a></li><li><a href="#locations" data-i="n4">Locations</a></li><li><a href="#about" data-i="n5">About Us</a></li><li><a href="#contact" data-i="n6">Contact Us</a></li>
+  </ul>
+  <button class="lang" id="lang" type="button">عربي</button>
+  <a class="btn gold cta" href="#search" data-i="find">Find Your Property</a>
+  <button class="menu" id="menu" type="button" aria-label="Menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 26 26" stroke="currentColor" stroke-width="1.5"><path d="M3 8h20M3 13h20M3 18h20"/></svg></button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="art" id="heroArt"></div>
+ <div class="wrap">
+  <h1 data-i="h1">Find Your Next Investment.</h1>
+  <p class="sub" data-i="hsub">Discover Egypt's finest real estate opportunities, from premium residential communities to high-value commercial investments.</p>
+  <div class="acts"><a class="btn gold" href="#projects" data-i="explore">Explore Projects</a><a class="btn ghost" href="#contact" data-i="advisor">Talk to an Advisor</a></div>
+  <form class="search" id="search" role="search" style="padding:0;gap:0">
+   <label><span data-i="sType">Property type</span><select id="qType"></select></label>
+   <label><span data-i="sLoc">Location</span><select id="qLoc"></select></label>
+   <label><span data-i="sBud">Budget</span><select id="qBud"></select></label>
+   <button class="btn gold" type="submit" data-i="sBtn">Search</button>
+  </form>
+ </div>
+</section>
+
+<section class="band" id="projects">
+ <div class="wrap">
+  <div class="head rv"><div><div class="kick" data-i="k1">Featured projects</div><h2 data-i="pH">Discover Exceptional Properties</h2></div><p data-i="pP">A curated selection from our partner developers, chosen for location, design and payment flexibility.</p></div>
+  <div class="filter" id="filter"><span id="fText"></span><button type="button" id="fClear" data-i="clear">Clear filters</button></div>
+  <div class="grid3" id="pGrid"></div>
+  <p class="note" data-i="sample">Sample listings shown for layout. Replace with your live projects, prices and plans before launch.</p>
+  <div class="center"><a class="btn line" href="#opps" data-i="viewAll">View All Projects</a></div>
+ </div>
+</section>
+
+<section class="band gray" id="categories">
+ <div class="wrap">
+  <div class="head rv"><div><div class="kick" data-i="k2">Browse by category</div><h2 data-i="cH">Find What You're Looking For</h2></div></div>
+  <div class="tiles" id="cGrid"></div>
+ </div>
+</section>
+
+<section class="band" id="locations">
+ <div class="wrap">
+  <div class="head rv"><div><div class="kick" data-i="k3">Locations</div><h2 data-i="lH">Explore Egypt's Most Promising Destinations</h2></div><p data-i="lP">From the eastern growth corridor to the Mediterranean, the destinations where Egypt is building next.</p></div>
+  <div class="locs" id="lGrid"></div>
+ </div>
+</section>
+
+<section class="band dark" id="developers">
+ <div class="wrap">
+  <div class="head rv"><div><div class="kick" data-i="k4">Partners</div><h2 data-i="dH">Our Development Partners</h2></div><p data-i="dP">We work with leading real estate developers to bring you carefully selected projects and opportunities across Egypt.</p></div>
+  <div class="devs" id="dGrid"></div>
+  <p class="note" data-i="dNote">Partner logos appear here once supplied. Each logo links to that developer's projects.</p>
+ </div>
+</section>
+
+<section class="band" id="why">
+ <div class="wrap why">
+  <div class="rv"><div class="kick" data-i="k5">Why choose us</div><h2 data-i="wH">More Than Finding a Property. Finding the Right Opportunity.</h2><p style="margin-top:22px;color:var(--ink2)" data-i="wP">We compare projects across developers so you don't have to, and we stay with you from the first call to the keys.</p><a class="btn" style="margin-top:30px" href="#contact" data-i="advisor">Talk to an Advisor</a></div>
+  <div class="bens" id="bGrid"></div>
+ </div>
+</section>
+
+<section class="band dark" id="opps">
+ <div class="wrap">
+  <div class="head rv"><div><div class="kick" data-i="k6">Investment opportunities</div><h2 data-i="oH">Your Next Investment Starts Here.</h2></div><p data-i="oP">Current units with price, payment plan and delivery. No promised returns — just the facts you need to decide.</p></div>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="opps" id="oList"></div>
+  <p class="note" data-i="sample">Sample listings shown for layout. Replace with your live projects, prices and plans before launch.</p>
+ </div>
+</section>
+
+<section class="band gray" id="about">
+ <div class="wrap about">
+  <div class="pic rv" id="aboutArt"></div>
+  <div class="rv">
+   <div class="kick" data-i="k7">About us</div>
+   <h2 data-i="aH">Your Trusted Real Estate Marketing Partner.</h2>
+   <p class="lead" data-i="aP">We are a real estate marketing company dedicated to connecting buyers and investors with the right property opportunities across Egypt. Through our partnerships with leading developers and our understanding of the real estate market, we help our clients explore, compare, and choose confidently.</p>
+   <div class="pillars" id="pillars"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band dark" id="contact">
+ <div class="wrap contact">
+  <div class="rv">
+   <div class="kick" data-i="k8">Contact</div>
+   <h2 data-i="ctH">Let's Find Your Perfect Property.</h2>
+   <p style="margin-top:20px;color:#bdb6aa" data-i="ctP">Tell us what you're looking for and an advisor will call you back with options that fit.</p>
+   <div class="chan">
+    <a href="https://wa.me/201000000000"><span><small>WhatsApp</small><bdi>+20 100 000 0000</bdi></span><span aria-hidden="true">→</span></a>
+    <a href="tel:+201000000000"><span><small data-i="call">Phone call</small><bdi>+20 100 000 0000</bdi></span><span aria-hidden="true">→</span></a>
+    <a href="https://facebook.com/"><span><small>Facebook</small>/abr.realestate</span><span aria-hidden="true">→</span></a>
+    <a href="https://instagram.com/"><span><small>Instagram</small>@abr.realestate</span><span aria-hidden="true">→</span></a>
+   </div>
+  </div>
+  <form id="lead" novalidate>
+   <div class="f"><label for="fName" data-i="fName">Name</label><input id="fName" autocomplete="name" required><span class="err" id="eName"></span></div>
+   <div class="f"><label for="fPhone" data-i="fPhone">Phone number</label><input id="fPhone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="01x xxxx xxxx" required><span class="err" id="ePhone"></span></div>
+   <div class="f"><label for="fInt" data-i="fInt">Property interest</label><select id="fInt"></select></div>
+   <div class="f"><label for="fLoc" data-i="fLoc">Preferred location</label><select id="fLoc"></select></div>
+   <div class="f full"><label for="fMsg" data-i="fMsg">Message (optional)</label><textarea id="fMsg"></textarea></div>
+   <button class="btn" type="submit" data-i="fBtn">Request a Consultation</button>
+   <div class="ok" id="ok" role="status"><strong data-i="okH">Thank you — your request is ready.</strong><p data-i="okP">Send it on WhatsApp and an advisor will reply shortly.</p><a class="btn gold" id="okWa" href="#" data-i="okBtn">Send via WhatsApp</a></div>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div><a class="logo" href="#home" style="color:var(--ivory)"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#b8996a" stroke-width="1.4"><path d="M4 31V14L17 4l13 10v17"/><path d="M11 31V19h12v12"/><path d="M2 31h30"/></svg><span><b>ABR</b><small data-i="tag">Real Estate Marketing</small></span></a><p style="margin-top:18px;max-width:340px;font-size:15px" data-i="fDesc">Connecting buyers and investors with carefully selected projects from Egypt's leading developers.</p></div>
+   <div><h4 data-i="fNav">Explore</h4><ul><li><a href="#projects" data-i="n2">Projects</a></li><li><a href="#developers" data-i="n3">Developers</a></li><li><a href="#locations" data-i="n4">Locations</a></li><li><a href="#about" data-i="n5">About Us</a></li></ul></div>
+   <div><h4 data-i="fSoc">Follow</h4><ul><li><a href="https://facebook.com/">Facebook</a></li><li><a href="https://instagram.com/">Instagram</a></li></ul></div>
+   <div><h4 data-i="n6">Contact Us</h4><ul><li><span data-i="call">Phone call</span>: <bdi>+20 100 000 0000</bdi></li><li>WhatsApp: <bdi>+20 100 000 0000</bdi></li><li data-i="addr">Cairo, Egypt</li></ul></div>
+  </div>
+  <div class="copy"><span>© <span id="yr"></span> ABR Real Estate. <span data-i="rights">All rights reserved.</span></span><span data-i="disc">Prices and plans are set by developers and may change.</span></div>
+ </div>
+</footer>
+
+<a class="wa" href="https://wa.me/201000000000" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1 2.1 3.2 5.1 4.5c1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5s.3-1.3.2-1.5-.3-.2-.6-.3z"/></svg></a>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle"><div class="sheet" id="sheet"></div></div>
+
+<script>
+{
+const T={
+en:{tag:'Real Estate Marketing',n1:'Home',n2:'Projects',n3:'Developers',n4:'Locations',n5:'About Us',n6:'Contact Us',find:'Find Your Property',h1:'Find Your Next Investment.',hsub:"Discover Egypt's finest real estate opportunities, from premium residential communities to high-value commercial investments.",explore:'Explore Projects',advisor:'Talk to an Advisor',sType:'Property type',sLoc:'Location',sBud:'Budget',sBtn:'Search',k1:'Featured projects',pH:'Discover Exceptional Properties',pP:'A curated selection from our partner developers, chosen for location, design and payment flexibility.',clear:'Clear filters',sample:'Sample listings shown for layout. Replace with your live projects, prices and plans before launch.',viewAll:'View All Projects',k2:'Browse by category',cH:"Find What You're Looking For",k3:'Locations',lH:"Explore Egypt's Most Promising Destinations",lP:'From the eastern growth corridor to the Mediterranean, the destinations where Egypt is building next.',k4:'Partners',dH:'Our Development Partners',dP:'We work with leading real estate developers to bring you carefully selected projects and opportunities across Egypt.',dNote:"Partner logos appear here once supplied. Each logo links to that developer's projects.",k5:'Why choose us',wH:'More Than Finding a Property. Finding the Right Opportunity.',wP:"We compare projects across developers so you don't have to, and we stay with you from the first call to the keys.",k6:'Investment opportunities',oH:'Your Next Investment Starts Here.',oP:'Current units with price, payment plan and delivery. No promised returns — just the facts you need to decide.',k7:'About us',aH:'Your Trusted Real Estate Marketing Partner.',aP:'We are a real estate marketing company dedicated to connecting buyers and investors with the right property opportunities across Egypt. Through our partnerships with leading developers and our understanding of the real estate market, we help our clients explore, compare, and choose confidently.',k8:'Contact',ctH:"Let's Find Your Perfect Property.",ctP:"Tell us what you're looking for and an advisor will call you back with options that fit.",call:'Phone call',fName:'Name',fPhone:'Phone number',fInt:'Property interest',fLoc:'Preferred location',fMsg:'Message (optional)',fBtn:'Request a Consultation',okH:'Thank you — your request is ready.',okP:'Send it on WhatsApp and an advisor will reply shortly.',okBtn:'Send via WhatsApp',fDesc:"Connecting buyers and investors with carefully selected projects from Egypt's leading developers.",fNav:'Explore',fSoc:'Follow',addr:'Cairo, Egypt',rights:'All rights reserved.',disc:'Prices and plans are set by developers and may change.',
+any:'Any',from:'From',egp:'EGP',m:'M',plan:'Payment plan',del:'Delivery',types:'Unit types',start:'Starting price',view:'View Project',dev:'Partner developer',ready:'Ready to move',launch:'New launch',browse:'Browse',exploreL:'Explore projects',showing:'Showing',results:'projects',none:'No sample projects match yet — talk to an advisor for off-market options.',ask:'Ask about this project',logo:'Partner logo',errName:'Please enter your name.',errPhone:'Please enter a valid Egyptian mobile number.',waMsg:'Hello ABR, I would like a consultation.',bud:['Under EGP 5M','EGP 5M – 10M','EGP 10M – 20M','Over EGP 20M']},
+ar:{tag:'للتسويق العقاري',n1:'الرئيسية',n2:'المشاريع',n3:'المطورين',n4:'المناطق',n5:'من نحن',n6:'تواصل معنا',find:'دوّر على وحدتك',h1:'فرصتك العقارية.. في المكان الصح.',hsub:'اكتشف أفضل المشاريع العقارية في مصر، واختار وحدتك من مجموعة متنوعة من المطورين وأقوى المواقع الاستثمارية.',explore:'استكشف المشاريع',advisor:'كلّم مستشار عقاري',sType:'نوع العقار',sLoc:'المنطقة',sBud:'الميزانية',sBtn:'ابحث',k1:'مشاريع مختارة',pH:'اكتشف أفضل المشاريع العقارية',pP:'مجموعة مختارة من مشاريع شركائنا، على أساس الموقع والتصميم ومرونة السداد.',clear:'مسح الفلاتر',sample:'المشاريع المعروضة أمثلة للتصميم. استبدلها بمشاريعك وأسعارك وأنظمة السداد الفعلية قبل الإطلاق.',viewAll:'كل المشاريع',k2:'تصفح حسب النوع',cH:'اختار نوع العقار اللي يناسبك',k3:'المناطق',lH:'اكتشف أهم المناطق العقارية في مصر',lP:'من شرق القاهرة للساحل الشمالي، المناطق اللي مصر بتبني فيها مستقبلها.',k4:'شركاؤنا',dH:'شركاء النجاح',dP:'بنشتغل مع كبار المطورين العقاريين عشان نقدملك مشاريع وفرص مختارة بعناية في كل مصر.',dNote:'شعارات الشركاء هتظهر هنا لما تتبعت. كل شعار بيودّي لمشاريع المطور.',k5:'ليه تختارنا',wH:'مش مجرد بنساعدك تشتري عقار.. بنساعدك تختار الفرصة الصح.',wP:'بنقارن المشاريع بين المطورين بدالك، وبنفضل معاك من أول مكالمة لحد استلام المفتاح.',k6:'فرص استثمارية',oH:'الفرصة العقارية المناسبة بتبدأ بقرار صح.',oP:'وحدات متاحة بالسعر ونظام السداد وميعاد الاستلام. من غير وعود بعوائد — بس المعلومات اللي تحتاجها عشان تقرر.',k7:'من نحن',aH:'شريكك في اختيار مستقبلك العقاري.',aP:'إحنا شركة تسويق عقاري بنوصّل المشترين والمستثمرين بالفرص العقارية المناسبة في كل مصر. من خلال شراكاتنا مع كبار المطورين وفهمنا للسوق، بنساعد عملاءنا يستكشفوا ويقارنوا ويختاروا بثقة.',k8:'تواصل معنا',ctH:'خلينا نساعدك تلاقي العقار المناسب.',ctP:'قولنا بتدور على إيه، ومستشار عقاري هيكلمك بالاختيارات المناسبة.',call:'اتصال',fName:'الاسم',fPhone:'رقم الموبايل',fInt:'نوع العقار',fLoc:'المنطقة المفضلة',fMsg:'رسالة (اختياري)',fBtn:'اطلب استشارة',okH:'شكرًا — طلبك جاهز.',okP:'ابعته على واتساب ومستشار هيرد عليك في أقرب وقت.',okBtn:'ابعت على واتساب',fDesc:'بنوصّل المشترين والمستثمرين بمشاريع مختارة من كبار المطورين في مصر.',fNav:'استكشف',fSoc:'تابعنا',addr:'القاهرة، مصر',rights:'جميع الحقوق محفوظة.',disc:'الأسعار وأنظمة السداد بيحددها المطور وممكن تتغير.',
+any:'الكل',from:'تبدأ من',egp:'ج.م',m:' مليون',plan:'نظام السداد',del:'الاستلام',types:'أنواع الوحدات',start:'السعر يبدأ من',view:'تفاصيل المشروع',dev:'مطور شريك',ready:'استلام فوري',launch:'إطلاق جديد',browse:'تصفح',exploreL:'استكشف المشاريع',showing:'عرض',results:'مشروع',none:'مفيش مشاريع مطابقة في الأمثلة — كلّم مستشار للفرص المتاحة.',ask:'اسأل عن المشروع',logo:'شعار الشريك',errName:'من فضلك اكتب اسمك.',errPhone:'من فضلك اكتب رقم موبايل مصري صحيح.',waMsg:'أهلاً ABR، محتاج استشارة عقارية.',bud:['أقل من 5 مليون','5 – 10 مليون','10 – 20 مليون','أكثر من 20 مليون']}};
+
+const CATS=[
+ {id:'res',en:'Residential',ar:'سكني',k:'towers',tone:'day',s:3},
+ {id:'com',en:'Commercial',ar:'تجاري',k:'mall',tone:'dusk',s:8},
+ {id:'adm',en:'Administrative',ar:'إداري',k:'office',tone:'day',s:5},
+ {id:'med',en:'Medical',ar:'طبي',k:'clinic',tone:'day',s:2},
+ {id:'coa',en:'Coastal',ar:'ساحلي',k:'coast',tone:'sea',s:4},
+ {id:'vil',en:'Villas & Luxury Homes',ar:'فيلات وقصور',k:'villa',tone:'dusk',s:6}];
+const LOCS=[
+ {id:'nc',en:'New Cairo',ar:'القاهرة الجديدة',de:'Established compounds, international schools and the Fifth Settlement business strip.',da:'كمبوندات راسخة ومدارس دولية وشارع التسعين التجاري.',k:'towers',tone:'dusk',s:11},
+ {id:'nac',en:'New Administrative Capital',ar:'العاصمة الإدارية الجديدة',de:"Egypt's new seat of government with its central business district.",da:'مقر الحكومة الجديد وحي المال والأعمال.',k:'office',tone:'dusk',s:12},
+ {id:'sz',en:'Sheikh Zayed',ar:'الشيخ زايد',de:'Green, low-density living close to West Cairo.',da:'سكن هادي وأخضر قريب من غرب القاهرة.',k:'villa',tone:'day',s:13},
+ {id:'oct',en:'6th of October',ar:'السادس من أكتوبر',de:'Universities, industry and value across the west.',da:'جامعات وصناعة وأسعار مناسبة في الغرب.',k:'towers',tone:'day',s:14},
+ {id:'nz',en:'New Zayed',ar:'زايد الجديدة',de:'A fast-growing extension with new master plans.',da:'امتداد سريع النمو بمخططات جديدة.',k:'villa',tone:'sea',s:15},
+ {id:'mc',en:'Mostakbal City',ar:'مستقبل سيتي',de:'Planned communities between New Cairo and the Capital.',da:'مجتمعات مخططة بين القاهرة الجديدة والعاصمة.',k:'towers',tone:'sea',s:16},
+ {id:'ncst',en:'North Coast',ar:'الساحل الشمالي',de:'Mediterranean resorts and year-round coastal cities.',da:'منتجعات على البحر المتوسط ومدن ساحلية طول السنة.',k:'coast',tone:'sea',s:17},
+ {id:'sok',en:'Ain Sokhna',ar:'العين السخنة',de:'Red Sea getaways an hour from Cairo.',da:'شاليهات على البحر الأحمر على بعد ساعة من القاهرة.',k:'coast',tone:'dusk',s:18}];
+// Sample data for layout only
+const P=[
+ {id:1,en:'The Crescent Residences',ar:'ذا كريسنت ريزيدنسز',loc:'nc',cat:'res',ty:['Apartments','Duplexes'],tya:['شقق','دوبلكس'],price:8.4,pe:'10% down · 8 years',pa:'10% مقدم · 8 سنين',del:'2028',st:'launch',k:'towers',tone:'dusk',s:21},
+ {id:2,en:'Meridian Business Park',ar:'ميريديان بيزنس بارك',loc:'nac',cat:'adm',ty:['Offices'],tya:['مكاتب إدارية'],price:6.2,pe:'15% down · 6 years',pa:'15% مقدم · 6 سنين',del:'2027',st:'launch',k:'office',tone:'day',s:22},
+ {id:3,en:'Azure Bay',ar:'أزور باي',loc:'ncst',cat:'coa',ty:['Chalets','Villas'],tya:['شاليهات','فيلات'],price:11.5,pe:'5% down · 9 years',pa:'5% مقدم · 9 سنين',del:'2029',st:'launch',k:'coast',tone:'sea',s:23},
+ {id:4,en:'Linden Villas',ar:'ليندن فيلاز',loc:'sz',cat:'vil',ty:['Standalone','Twin houses'],tya:['فيلا مستقلة','توين هاوس'],price:24,pe:'20% down · 5 years',pa:'20% مقدم · 5 سنين',del:'Ready',dela:'جاهزة',st:'ready',k:'villa',tone:'dusk',s:24},
+ {id:5,en:'Galleria Walk',ar:'جاليريا ووك',loc:'mc',cat:'com',ty:['Retail','Restaurants'],tya:['محلات','مطاعم'],price:9.8,pe:'10% down · 7 years',pa:'10% مقدم · 7 سنين',del:'2027',st:'launch',k:'mall',tone:'dusk',s:25},
+ {id:6,en:'Vita Medical Hub',ar:'فيتا ميديكال هب',loc:'oct',cat:'med',ty:['Clinics'],tya:['عيادات'],price:4.6,pe:'10% down · 6 years',pa:'10% مقدم · 6 سنين',del:'Ready',dela:'جاهزة',st:'ready',k:'clinic',tone:'day',s:26},
+ {id:7,en:'Sokhna Terraces',ar:'سخنة تيراسز',loc:'sok',cat:'coa',ty:['Chalets'],tya:['شاليهات'],price:5.3,pe:'Ready · 50% cash',pa:'جاهز · 50% كاش',del:'Ready',dela:'جاهزة',st:'ready',k:'coast',tone:'dusk',s:27},
+ {id:8,en:'Westfield Gardens',ar:'ويستفيلد جاردنز',loc:'nz',cat:'res',ty:['Apartments','Townhouses'],tya:['شقق','تاون هاوس'],price:7.1,pe:'5% down · 10 years',pa:'5% مقدم · 10 سنين',del:'2029',st:'launch',k:'towers',tone:'day',s:28},
+ {id:9,en:'Capital Tower One',ar:'كابيتال تاور وان',loc:'nac',cat:'com',ty:['Retail','Offices'],tya:['محلات','مكاتب'],price:12.9,pe:'Ready · 6 years',pa:'جاهز · 6 سنين',del:'Ready',dela:'جاهزة',st:'ready',k:'office',tone:'dusk',s:29}];
+const BENS=[
+ {en:['Carefully Selected Projects','Every project is reviewed for developer track record, location and contract terms.'],ar:['مشاريع مختارة بعناية','كل مشروع بنراجع سابقة أعمال مطوره وموقعه وشروط تعاقده.'],i:'<path d="M5 12l4 4 10-10"/><rect x="2" y="2" width="20" height="20"/>'},
+ {en:['Trusted Developer Partners',"We work directly with developers, so you see current prices and plans."],ar:['مطورين موثوقين','بنتعامل مع المطورين مباشرة، فبتشوف الأسعار والأنظمة الحالية.'],i:'<path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-7h6v7"/>'},
+ {en:['Diverse Property Options','Residential, commercial, administrative, medical and coastal, in one place.'],ar:['اختيارات متنوعة','سكني وتجاري وإداري وطبي وساحلي في مكان واحد.'],i:'<rect x="2" y="9" width="8" height="13"/><rect x="12" y="3" width="10" height="19"/>'},
+ {en:['Investment-Oriented Guidance','Plain comparisons of price per metre, payment plans and delivery timelines.'],ar:['توجيه استثماري','مقارنات واضحة لسعر المتر وأنظمة السداد ومواعيد الاستلام.'],i:'<path d="M2 20h20"/><path d="M4 16l5-5 4 3 7-8"/>'},
+ {en:['Personalized Recommendations','A shortlist built around your budget, location and timeline.'],ar:['ترشيحات على مقاسك','قائمة مختصرة حسب ميزانيتك ومنطقتك وتوقيتك.'],i:'<circle cx="12" cy="8" r="4"/><path d="M4 22c1-5 4-7 8-7s7 2 8 7"/>'},
+ {en:['Support Throughout Your Journey','From site visits to contract signing and handover.'],ar:['دعم في كل خطوة','من المعاينة لحد التعاقد واستلام الوحدة.'],i:'<path d="M3 12h4l3-8 4 16 3-8h4"/>'}];
+const PILL={en:[['Company overview','A marketing partner to Egypt\'s developers, focused on presenting projects clearly and honestly.'],['Mission','Help every client choose a property that fits their life and their numbers.'],['Vision','To be the most trusted name between Egypt\'s developers and their buyers.'],['Client-first approach','Advice built on your goals, never on commission alone — with market expertise across every major destination.']],
+ar:[['عن الشركة','شريك تسويقي لكبار المطورين في مصر، بنعرض المشاريع بوضوح وأمانة.'],['رسالتنا','نساعد كل عميل يختار عقار يناسب حياته وميزانيته.'],['رؤيتنا','نكون الاسم الأكثر ثقة بين المطورين والمشترين في مصر.'],['العميل أولاً','نصيحة مبنية على أهدافك، مع خبرة في السوق في كل المناطق الكبرى.']]};
+const TABS=[{id:'com',en:'Commercial Investments',ar:'استثمار تجاري'},{id:'adm',en:'Administrative Offices',ar:'مكاتب إدارية'},{id:'res',en:'Residential Properties',ar:'سكني'},{id:'coa',en:'Coastal Properties',ar:'ساحلي'},{id:'launch',en:'New Launches',ar:'إطلاقات جديدة'},{id:'ready',en:'Ready-to-Deliver Units',ar:'استلام فوري'}];
+const BUD=[[0,5],[5,10],[10,20],[20,1e9]];
+
+/* ---------- drawn architectural scenes ---------- */
+let uid=0;
+const TONES={dusk:{sky:['#2b2723','#caa57a'],sun:'#f1d3a2',face:'#3a3631',side:'#25221f',win:'#e8c891',ground:'#1d1b18',far:'#5a4f43'},
+ day:{sky:['#b9c0c1','#efe8dc'],sun:'#fff6e4',face:'#efe9df',side:'#c9c0b2',win:'#7c8a90',ground:'#8d8679',far:'#c8c4bb'},
+ sea:{sky:['#a9bcc1','#efe7d8'],sun:'#fff7e8',face:'#f4efe6',side:'#cfc6b6',win:'#5f7680',ground:'#d9ccb2',far:'#bcc3c1'}};
+function scene(kind,seed,tone){
+ let x=seed*7919%233280;const r=()=>(x=(x*9301+49297)%233280)/233280;
+ const p=TONES[tone]||TONES.day,id='g'+(uid++),G=240;
+ let o=`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${id}s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${p.sky[0]}"/><stop offset="1" stop-color="${p.sky[1]}"/></linearGradient><pattern id="${id}w" width="7" height="9" patternUnits="userSpaceOnUse"><rect x="1.4" y="1.6" width="3.6" height="5" fill="${p.win}" opacity=".85"/></pattern><pattern id="${id}v" width="9" height="300" patternUnits="userSpaceOnUse"><rect width="1" height="300" fill="${p.win}" opacity=".7"/></pattern><pattern id="${id}h" width="400" height="12" patternUnits="userSpaceOnUse"><rect width="400" height="4" y="5" fill="${p.win}" opacity=".75"/></pattern></defs><rect width="400" height="300" fill="url(#${id}s)"/><circle cx="${90+r()*220}" cy="${70+r()*50}" r="46" fill="${p.sun}" opacity=".45"/>`;
+ for(let i=0;i<9;i++){const w=20+r()*30,h=20+r()*60;o+=`<rect x="${i*46-10+r()*10}" y="${G-h}" width="${w}" height="${h}" fill="${p.far}" opacity=".55"/>`}
+ const b=(bx,bw,bh,pat)=>{const y=G-bh,sw=bw*.2;return `<rect x="${bx}" y="${y}" width="${bw}" height="${bh}" fill="${p.face}"/><rect x="${bx+bw}" y="${y+3}" width="${sw}" height="${bh-3}" fill="${p.side}"/><rect x="${bx+5}" y="${y+8}" width="${bw-10}" height="${bh-14}" fill="url(#${id}${pat})"/><rect x="${bx}" y="${y}" width="${bw}" height="1.5" fill="${p.sun}" opacity=".8"/>`};
+ if(kind==='towers'){let cx=20;while(cx<380){const w=34+r()*30,h=90+r()*120;o+=b(cx,w,h,'w');cx+=w+14+r()*18}}
+ else if(kind==='office'){o+=b(30,70,120,'w')+b(290,70,140,'w')+b(150,100,215,'v')+`<rect x="150" y="20" width="100" height="6" fill="${p.side}"/>`}
+ else if(kind==='clinic'){o+=b(240,80,150,'w')+b(60,230,115,'h')+`<rect x="130" y="${G-30}" width="90" height="5" fill="${p.side}"/><rect x="168" y="${G-28}" width="14" height="28" fill="${p.win}" opacity=".6"/>`}
+ else if(kind==='mall'){o+=b(220,60,180,'w')+b(30,330,80,'v')+`<rect x="20" y="${G-86}" width="360" height="8" fill="${p.side}"/>`}
+ else if(kind==='villa'){o+=`<rect x="0" y="${G-6}" width="400" height="6" fill="${p.side}"/>`;o+=b(70,250,44,'v')+`<rect x="130" y="${G-84}" width="200" height="36" fill="${p.face}"/><rect x="140" y="${G-78}" width="120" height="24" fill="${p.win}" opacity=".55"/><rect x="120" y="${G-88}" width="230" height="5" fill="${p.side}"/><rect x="60" y="${G-48}" width="280" height="4" fill="${p.side}"/>`;for(let i=0;i<3;i++){const tx=20+i*170+r()*20;o+=`<ellipse cx="${tx}" cy="${G-40}" rx="16" ry="34" fill="#4b5546" opacity=".8"/><rect x="${tx-1.5}" y="${G-10}" width="3" height="10" fill="#3b3a33"/>`}o+=`<rect x="90" y="${G+8}" width="220" height="14" fill="#8fb0b6" opacity=".8"/>`}
+ else if(kind==='coast'){o+=`<rect x="0" y="${G-36}" width="400" height="40" fill="#6f8f98"/><rect x="0" y="${G-36}" width="400" height="2" fill="${p.sun}" opacity=".7"/>`;for(let i=0;i<7;i++){const w=46,h=22+i%3*12;o+=b(i*56+6,w,h,'h')}o+=`<rect x="0" y="${G}" width="400" height="60" fill="${p.ground}"/>`}
+ o+=`<rect x="0" y="${G}" width="400" height="60" fill="${p.ground}"/><rect x="0" y="${G}" width="400" height="1.5" fill="${p.sun}" opacity=".35"/></svg>`;
+ return o;
+}
+
+/* ---------- state + helpers ---------- */
+let L='en';try{L=localStorage.getItem('abr-lang')||'en'}catch(e){}
+const f={type:'',loc:'',bud:''};let tab='com';
+const $=s=>document.querySelector(s);
+const t=k=>T[L][k];
+const nm=o=>o[L];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const loc=id=>LOCS.find(l=>l.id===id);
+const cat=id=>CATS.find(c=>c.id===id);
+const fmt=n=>L==='ar'?`${n.toLocaleString('ar-EG')}${t('m')} ${t('egp')}`:`${t('egp')} ${n}${t('m')}`;
+const dl=p=>L==='ar'?(p.dela||p.del):p.del;
+const opts=(arr,lab)=>`<option value="">${esc(t('any'))}</option>`+arr.map(a=>`<option value="${a.id}">${esc(lab(a))}</option>`).join('');
+
+function card(p){return `<article class="card rv seen"><div class="pic">${scene(p.k,p.s,p.tone)}<span class="tag">${esc(t(p.st))}</span><span class="loc">${esc(nm(loc(p.loc)))}</span></div><div class="body"><div><div class="dev">${esc(t('dev'))}</div><h3>${esc(nm(p))}</h3></div><dl class="facts"><div><dt>${t('start')}</dt><dd>${fmt(p.price)}</dd></div><div><dt>${t('del')}</dt><dd>${esc(dl(p))}</dd></div><div><dt>${t('types')}</dt><dd style="white-space:normal">${esc((L==='ar'?p.tya:p.ty).join(' · '))}</dd></div><div><dt>${t('plan')}</dt><dd style="white-space:normal">${esc(L==='ar'?p.pa:p.pe)}</dd></div></dl><button class="btn line" type="button" data-p="${p.id}">${t('view')}</button></div></article>`}
+
+function renderProjects(){
+ const on=f.type||f.loc||f.bud;
+ let list=P.filter(p=>(!f.type||p.cat===f.type)&&(!f.loc||p.loc===f.loc)&&(!f.bud||(p.price>=BUD[f.bud][0]&&p.price<BUD[f.bud][1])));
+ if(!on)list=list.slice(0,6);
+ $('#pGrid').innerHTML=list.length?list.map(card).join(''):`<p style="grid-column:1/-1;padding:40px 0;color:var(--ink2)">${esc(t('none'))}</p>`;
+ $('#filter').classList.toggle('on',!!on);
+ if(on){const parts=[f.type&&nm(cat(f.type)),f.loc&&nm(loc(f.loc)),f.bud!==''&&t('bud')[f.bud]].filter(Boolean);$('#fText').textContent=`${t('showing')} ${list.length} ${t('results')} · ${parts.join(' · ')}`}
+}
+function renderOpps(){
+ $('#tabs').innerHTML=TABS.map(x=>`<button role="tab" type="button" aria-selected="${x.id===tab}" data-t="${x.id}">${esc(nm(x))}</button>`).join('');
+ const list=P.filter(p=>p.cat===tab||p.st===tab);
+ $('#oList').innerHTML=list.map(p=>`<div class="opp"><div><small>${esc(nm(cat(p.cat)))}</small><h3>${esc(nm(p))}</h3></div><div><small>${t('sLoc')}</small><b>${esc(nm(loc(p.loc)))}</b></div><div><small>${t('start')}</small><b>${fmt(p.price)}</b></div><div><small>${t('del')}</small><b>${esc(dl(p))}</b></div><button class="btn ghost" type="button" data-p="${p.id}">${t('view')}</button></div>`).join('')||`<p style="padding:30px 0;color:#9c958a">${esc(t('none'))}</p>`;
+}
+function render(){
+ const h=document.documentElement;h.lang=L;h.dir=L==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-i]').forEach(e=>{const v=t(e.dataset.i);if(typeof v==='string')e.textContent=v});
+ $('#lang').textContent=L==='ar'?'English':'عربي';
+ const sel=(q,html,val)=>{const e=$(q);e.innerHTML=html;e.value=val};
+ sel('#qType',opts(CATS,nm),f.type);sel('#qLoc',opts(LOCS,nm),f.loc);
+ sel('#qBud',`<option value="">${esc(t('any'))}</option>`+t('bud').map((b,i)=>`<option value="${i}">${esc(b)}</option>`).join(''),f.bud);
+ const fi=$('#fInt').value,fl=$('#fLoc').value;sel('#fInt',opts(CATS,nm),fi);sel('#fLoc',opts(LOCS,nm),fl);
+ $('#cGrid').innerHTML=CATS.map(c=>`<button class="tile" type="button" data-c="${c.id}">${scene(c.k,c.s,c.tone)}<span class="t"><h3>${esc(nm(c))}</h3><span class="go">${esc(t('browse'))}</span></span></button>`).join('');
+ $('#lGrid').innerHTML=LOCS.map(l=>`<button class="tile" type="button" data-l="${l.id}">${scene(l.k,l.s,l.tone)}<span class="t"><h3>${esc(nm(l))}</h3><p>${esc(L==='ar'?l.da:l.de)}</p><span class="go">${esc(t('exploreL'))}</span></span></button>`).join('');
+ $('#dGrid').innerHTML=Array.from({length:8},()=>`<div>${esc(t('logo'))}</div>`).join('');
+ $('#bGrid').innerHTML=BENS.map(b=>`<div class="ben"><svg viewBox="0 0 24 24">${b.i}</svg><div><h3>${esc(b[L][0])}</h3><p>${esc(b[L][1])}</p></div></div>`).join('');
+ $('#pillars').innerHTML=PILL[L].map(x=>`<div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></div>`).join('');
+ renderProjects();renderOpps();
+}
+$('#heroArt').innerHTML=scene('towers',42,'dusk');
+$('#aboutArt').innerHTML=scene('office',77,'dusk');
+$('#yr').textContent=new Date().getFullYear();
+
+/* ---------- events ---------- */
+const go=id=>document.getElementById(id).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('#lang').addEventListener('click',()=>{L=L==='ar'?'en':'ar';try{localStorage.setItem('abr-lang',L)}catch(e){}render()});
+const nav=$('#nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
+$('#menu').addEventListener('click',()=>{const o=nav.classList.toggle('open');$('#menu').setAttribute('aria-expanded',o);if(o)nav.classList.add('solid')});
+$('#links').addEventListener('click',e=>{if(e.target.closest('a'))nav.classList.remove('open')});
+$('#search').addEventListener('submit',e=>{e.preventDefault();f.type=$('#qType').value;f.loc=$('#qLoc').value;f.bud=$('#qBud').value;renderProjects();go('projects')});
+$('#fClear').addEventListener('click',()=>{f.type=f.loc=f.bud='';render()});
+$('#cGrid').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;f.type=b.dataset.c;f.loc=f.bud='';render();go('projects')});
+$('#lGrid').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;f.loc=b.dataset.l;f.type=f.bud='';render();go('projects')});
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;renderOpps()});
+$('#tabs').addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const i=TABS.findIndex(x=>x.id===tab),d=(e.key==='ArrowRight')!==(L==='ar')?1:-1;tab=TABS[(i+d+TABS.length)%TABS.length].id;renderOpps();$(`[data-t="${tab}"]`).focus()});
+const modal=$('#modal');let last=null;
+const wa=msg=>`https://wa.me/201000000000?text=${encodeURIComponent(msg)}`;
+function openP(id){const p=P.find(x=>x.id==id);if(!p)return;last=document.activeElement;
+ $('#sheet').innerHTML=`<div class="pic">${scene(p.k,p.s,p.tone)}<span class="tag">${esc(t(p.st))}</span></div><div class="in"><button class="x" type="button" aria-label="Close">×</button><div class="dev">${esc(t('dev'))} · ${esc(nm(loc(p.loc)))}</div><h3 id="mTitle" style="font-size:34px">${esc(nm(p))}</h3><dl class="facts"><div><dt>${t('start')}</dt><dd>${fmt(p.price)}</dd></div><div><dt>${t('del')}</dt><dd>${esc(dl(p))}</dd></div><div><dt>${t('types')}</dt><dd style="white-space:normal">${esc((L==='ar'?p.tya:p.ty).join(' · '))}</dd></div><div><dt>${t('plan')}</dt><dd style="white-space:normal">${esc(L==='ar'?p.pa:p.pe)}</dd></div></dl><a class="btn gold" href="${wa(t('waMsg')+' — '+nm(p))}">${t('ask')}</a><a class="btn line" href="#contact" data-close>${t('advisor')}</a><p class="note" style="margin:0">${esc(t('sample'))}</p></div>`;
+ modal.classList.add('on');$('.x').focus()}
+const closeM=()=>{modal.classList.remove('on');last&&last.focus()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)openP(b.dataset.p)});
+modal.addEventListener('click',e=>{if(e.target===modal||e.target.closest('.x'))closeM();else if(e.target.closest('[data-close]'))modal.classList.remove('on')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('on'))closeM()});
+$('#lead').addEventListener('submit',e=>{e.preventDefault();
+ const n=$('#fName'),ph=$('#fPhone'),pv=ph.value.replace(/[\s-]/g,'');
+ const okN=n.value.trim().length>1,okP=/^(\+?20|0)?1[0125]\d{8}$/.test(pv);
+ n.setAttribute('aria-invalid',!okN);ph.setAttribute('aria-invalid',!okP);
+ $('#eName').textContent=okN?'':t('errName');$('#ePhone').textContent=okP?'':t('errPhone');
+ if(!okN||!okP){(okN?ph:n).focus();return}
+ const it=$('#fInt').value,lc=$('#fLoc').value;
+ const msg=[t('waMsg'),`${t('fName')}: ${n.value.trim()}`,`${t('fPhone')}: ${pv}`,it&&`${t('fInt')}: ${nm(cat(it))}`,lc&&`${t('fLoc')}: ${nm(loc(lc))}`,$('#fMsg').value.trim()].filter(Boolean).join('\n');
+ $('#okWa').href=wa(msg);$('#ok').classList.add('on');$('#okWa').focus()});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('seen');io.unobserve(x.target)}}),{threshold:.12});
+render();
+document.querySelectorAll('.rv:not(.seen)').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
